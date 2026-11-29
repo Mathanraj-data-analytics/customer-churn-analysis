@@ -78,3 +78,11 @@ Mathanraj K
 BE Computer Science and Engineering | 2026 Graduate
 
 GitHub: https://github.com/Mathanraj-data-analytics
+
+## Dashboard Preview
+
+### Page 1 – Customer Churn Dashboard
+![Customer Churn Dashboard](reports/visualizations/PowerBI_Dashboard_Page1.png)
+
+### Page 2 – Business Insights
+![Business Insights](reports/visualizations/PowerBI_Dashboard_Page2.png)
